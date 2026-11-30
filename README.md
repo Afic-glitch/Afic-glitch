@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Afic 👋</h1>
 
 <h3 align="center">
-Frontend Developer | Python Programmer
+Aspiring Quantum and Cloud Engineer  | Python Programmer
 </h3>
 
 <p align="center">
